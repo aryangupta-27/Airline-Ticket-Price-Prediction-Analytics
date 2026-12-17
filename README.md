@@ -171,7 +171,7 @@ AIRLINE-PRICING-AND-DEMAND-ANALYTICS/
 │   └── SQL_Queries.sql
 │
 ├── Python_EDA/
-│   └── Python_Analysis.ipynb
+│   └── Python_Analysis(1).ipynb
 │
 ├── Machine_Learning/
 │   └── Machine_Learning.ipynb
