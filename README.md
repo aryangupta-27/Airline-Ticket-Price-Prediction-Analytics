@@ -190,20 +190,18 @@ AIRLINE-PRICING-AND-DEMAND-ANALYTICS/
 ```
 
 
-## 📈 13. Power BI Dashboard
 
-The Power BI dashboard presents the project's analytical findings through interactive visualisations.
+## 📊 Power BI Dashboard
 
-### Page 1 – Airline Pricing Analysis
+### 1. Airline Pricing Analysis
+![Airline Pricing Analysis](images/Airline Pricing Analysis.jpg)
 
-### Page 2 – Route Analysis
+### 2. Route Analysis
+![Route Analysis](images/Route Analysis.jpg)
 
-**Dashboard Screenshot**
+### 3. Model Performance Analysis
+![Model Performance Analysis](images/Model Performance Analysis.jpg)
 
-
-### Page 3 – Model Performance Analysis
-
-**Dashboard Screenshot**
 
 
 
