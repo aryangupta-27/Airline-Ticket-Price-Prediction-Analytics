@@ -179,9 +179,9 @@ AIRLINE-PRICING-AND-DEMAND-ANALYTICS/
 ├── PowerBI/
 │   ├── PowerBI_Dashboard.pbix
 │   └── Dashboard_Screenshots/
-│       ├── Airline_Pricing_Analysis.png
-│       ├── Route_Analysis.png
-│       └── Price_Prediction_Analysis.png
+│       ├── Airline Pricing Analysis.png
+│       ├── Route Analysis.png
+│       └── Model Performance Analysis.png
 │
 ├── Documentation/
 │   └── Project_Document.pdf
@@ -190,19 +190,18 @@ AIRLINE-PRICING-AND-DEMAND-ANALYTICS/
 ```
 
 
-
 ## 📊 Power BI Dashboard
 
+This section presents the interactive analysis and visual insights developed using Power BI.
+
 ### 1. Airline Pricing Analysis
-![Airline Pricing Analysis](images/Airline Pricing Analysis.jpg)
+![Airline Pricing Analysis](images/Airline%20Pricing%20Analysis.jpg)
 
 ### 2. Route Analysis
-![Route Analysis](images/Route Analysis.jpg)
+![Route Analysis](images/Route%20Analysis.jpg)
 
 ### 3. Model Performance Analysis
-![Model Performance Analysis](images/Model Performance Analysis.jpg)
-
-
+![Model Performance Analysis](images/Model%20Performance%20Analysis.jpg)
 
 
 ## 🚀 14. Future Scope
