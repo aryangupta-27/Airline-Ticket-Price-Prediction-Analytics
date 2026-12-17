@@ -1,119 +1,228 @@
-# ✈️ Airline Ticket Price Prediction & Analytics
+# ✈️ Airline Price Prediction & Analytics
 
-An end-to-end data analytics and machine learning project focused on understanding airline ticket pricing patterns, identifying key pricing factors, and predicting flight ticket prices using historical data.
+### Data Analysis | Machine Learning | Business Intelligence
 
-## 📌 Project Overview
+An end-to-end analytics project focused on understanding historical airline ticket pricing patterns and developing machine-learning models to estimate ticket prices using flight-related characteristics.
 
-Airline ticket prices fluctuate based on several factors, including airline, travel class, route, number of stops, journey duration, and days left before departure.
+---
 
-This project uses data analytics and predictive modelling to explore these patterns and generate meaningful business insights.
+## 📌 1. Project Overview
 
-## 🎯 Project Objectives
+Airline ticket prices vary across airlines, routes, travel classes, flight timings, journey duration and booking periods. Analysing these variations can help identify important pricing patterns within historical flight data.
 
-- Analyse airline ticket pricing patterns.
-- Identify key factors influencing ticket prices.
-- Perform exploratory data analysis.
-- Develop and evaluate machine learning models.
-- Build interactive dashboards for business insights.
+This project uses data analytics, SQL, Python, machine learning and Power BI to analyse historical airline ticket prices, identify relevant pricing factors and develop predictive models.
 
-## 📊 Dataset
+**Project Focus:** Historical Airline Ticket Price Analysis and Prediction
 
-- **Dataset:** Indian Airline Flight Price Dataset
+## 🎯 2. Project Objectives
+
+- Analyse historical airline ticket pricing patterns.
+- Compare prices across airlines, routes and travel classes.
+- Identify relationships between ticket prices and flight characteristics.
+- Perform structured business analysis using SQL.
+- Conduct Exploratory Data Analysis using Python.
+- Develop and compare regression models.
+- Present findings through interactive Power BI dashboards.
+
+## 📂 3. Dataset Overview
+
+- **Dataset:** Airline Ticket Price Prediction Dataset
 - **Source:** Kaggle
-- **Records:** 300,153
-- **Original Features:** 12
+- **Total Records:** 300,153
 - **Target Variable:** Price
+- **Problem Type:** Regression
 
-## 🛠️ Tools & Technologies
+### Key Features
 
-| Technology | Application |
+| Feature | Description |
 |---|---|
-| Excel | Data cleaning, PivotTables & analysis |
-| PostgreSQL | Data validation & SQL queries |
-| Python | EDA & data visualisation |
-| Scikit-learn | Predictive modelling |
+| Airline | Operating airline |
+| Source City | Departure city |
+| Destination City | Arrival city |
+| Departure Time | Departure time category |
+| Arrival Time | Arrival time category |
+| Stops | Number of stops |
+| Class | Travel class |
+| Duration | Flight duration |
+| Days Left | Days remaining before departure |
+| Price | Historical ticket price |
+
+*Dataset source URL: [Insert the original Kaggle dataset link here.]*
+
+## 🛠️ 4. Tools & Technologies
+
+| Tool | Application |
+|---|---|
+| Microsoft Excel | Data cleaning, PivotTables and analysis |
+| PostgreSQL | SQL-based business analysis |
+| Python | Data analysis and machine learning |
+| Pandas & NumPy | Data manipulation |
+| Matplotlib & Seaborn | Data visualisation |
+| Scikit-learn | Model development and evaluation |
+| Jupyter Notebook | Python development environment |
 | Power BI | Interactive dashboards |
 
-## 🔍 Project Workflow
+## 🔄 5. Project Workflow
 
-**1. Excel Analysis**
-- Data cleaning and validation.
-- Outlier detection using IQR.
-- PivotTable analysis and visualisation.
-- Airline, route, class and booking-window analysis.
+1. Dataset Collection and Understanding
+2. Data Cleaning and Preparation using Excel
+3. Exploratory Business Analysis using Excel
+4. SQL-Based Analysis using PostgreSQL
+5. Exploratory Data Analysis using Python
+6. Machine-Learning Model Development
+7. Model Evaluation and Comparison
+8. Power BI Dashboard Development
 
-**2. SQL Analysis – PostgreSQL**
-- Dataset import and validation.
-- Business-oriented SQL queries.
-- Airline-wise and route-wise pricing analysis.
-- Analysis of pricing patterns across different flight attributes.
+## 📊 6. Excel Analysis
 
-**3. Exploratory Data Analysis – Python**
-- Univariate, bivariate and multivariate analysis.
-- Feature analysis and visualisation.
-- Identification of pricing patterns and relationships.
+Performed data preparation, exploratory business analysis and outlier analysis.
 
-**4. Machine Learning & Prediction**
+Key areas analysed:
+- Airline and Travel Class Pricing
+- Source and Destination Analysis
+- Price by Number of Stops
+- Departure Time Analysis
+- Booking Lead-Time Analysis
+- Outlier Detection using IQR
 
-Models developed and evaluated:
-- Mean Baseline
-- Linear Regression
-- Decision Tree Regressor
-- Random Forest Regressor
+## 🗄️ 7. SQL Analysis
 
-Model evaluation using MAE, RMSE and R².
+PostgreSQL was used to perform structured business analysis on the dataset.
 
-**5. Power BI Dashboards**
-- Airline Pricing Analysis.
-- Route Analysis.
-- Interactive filters and pricing visualisations.
-- Airline, travel class and route comparisons.
+Key analysis areas:
+- Airline and Class Pricing Performance
+- Route-Wise Average Price Analysis
+- Price by Booking Lead Time
+- Price by Number of Stops
+- Overall Ticket Price Distribution
+- Airline Ranking by Travel Class
+- Route and Travel-Class Comparison
 
-## 📈 Model Performance
+## 🐍 8. Python Exploratory Data Analysis
 
-| Model | Test R² |
-|---|---:|
-| Linear Regression | 0.9113 |
-| Decision Tree | 0.9757 |
-| Tuned Decision Tree | **0.9770** |
-| Random Forest | 0.9769 |
+Python was used to explore the dataset and identify relationships between ticket prices and flight characteristics.
 
-**Key Result:** The tuned Decision Tree achieved the highest test R² of 0.9770, while the original Decision Tree recorded the lowest test MAE of ₹1,162.75.
+Key analysis areas:
+- Univariate Analysis
+- Bivariate Analysis
+- Multivariate Analysis
+- Price Distribution
+- Airline and Class-Wise Pricing
+- Route and Stop Analysis
+- Correlation Analysis
+- Feature Relationships
 
-## 💡 Key Business Insights
+## 🤖 9. Machine Learning & Model Performance
 
-- Travel class emerged as the most influential feature in the Random Forest model.
-- Flight duration and days left also contributed to price predictions.
-- Ticket prices vary across airlines and routes.
-- Booking lead time and number of stops provide additional dimensions for pricing analysis.
+Four regression approaches were developed and compared using a training and testing dataset.
 
-## 📁 Repository Structure
+### Model Comparison
+
+| Model | MAE (₹) | RMSE (₹) | R² |
+|---|---:|---:|---:|
+| Baseline | 19,768.69 | 22,704.24 | ≈ 0.0000 |
+| Linear Regression | 4,553.29 | 6,761.71 | 0.9113 |
+| Decision Tree | 1,162.75 | 3,535.71 | 0.9757 |
+| Decision Tree (Depth 20) | 1,416.27 | 3,441.69 | 0.9770 |
+| Random Forest | 1,794.56 | 3,447.48 | 0.9769 |
+
+### Key Findings
+
+- Decision Tree and Random Forest performed substantially better than the baseline and Linear Regression.
+- The original Decision Tree achieved the lowest MAE.
+- The depth-20 Decision Tree achieved the lowest RMSE and highest R² among the compared models.
+- Travel Class emerged as the strongest predictive signal in the Random Forest feature-importance analysis.
+- Flight Duration and Days Left also contributed to the model predictions.
+
+**Provisional Model Selection:** Decision Tree Regressor (max_depth = 20), based on its overall test-set results.
+
+*Note: Model selection is provisional because the test set was also used during the comparison of tree depths. Cross-validation or a separate validation set is recommended for more rigorous evaluation.*
+
+## 💡 10. Key Business Insights
+
+- Travel Class is an important factor associated with historical ticket-price variation.
+- Airline and route characteristics show differences in average ticket prices.
+- Booking lead time and flight duration provide additional information for price estimation.
+- Machine-learning models can identify complex relationships between flight attributes and historical ticket prices.
+- Predicted prices can potentially support historical fare benchmarking and analytical review.
+
+## ⚠️ 11. Project Scope & Limitations
+
+This project focuses on historical ticket-price analysis and predictive estimation.
+
+- Predictions are based on historical data and do not represent real-time airline fares.
+- The project does not directly forecast actual passenger demand or booking volumes.
+- Actual airline revenue, profitability or revenue improvement has not been measured.
+- The dataset does not include live seat availability, booking records, competitor fares or airline operating costs.
+- Model predictions are estimates, not guaranteed market prices.
+
+## 📁 12. Repository Structure
 
 ```text
-airline-ticket-price-prediction-analytics/
-│
-├── README.md
+AIRLINE-PRICING-AND-DEMAND-ANALYTICS/
 │
 ├── Dataset/
+│   └── Clean_data.csv
 │
-├── Excel_Analysis/
+├── Excel/
+│   └── Excel_Analysis.xlsx
 │
-├── SQL_Analysis/
+├── SQL/
+│   └── SQL_Queries.sql
 │
-├── Python_Analysis/
+├── Python_EDA/
+│   └── Python_Analysis.ipynb
 │
 ├── Machine_Learning/
+│   └── Machine_Learning.ipynb
 │
-├── PowerBI_Dashboard/
-│   └── Screenshots/
+├── PowerBI/
+│   ├── PowerBI_Dashboard.pbix
+│   └── Dashboard_Screenshots/
+│       ├── Airline_Pricing_Analysis.png
+│       ├── Route_Analysis.png
+│       └── Price_Prediction_Analysis.png
+│
+├── Documentation/
+│   └── Project_Document.pdf
+│
+└── README.md
+```
 
 
-## 🚀 Business Application
+## 📈 13. Power BI Dashboard
 
-The project demonstrates how data analytics and predictive modelling can support historical fare analysis, pricing comparisons, identification of pricing factors, and data-driven decision-making.
+The Power BI dashboard presents the project's analytical findings through interactive visualisations.
 
-## 👨‍💻 Project Domain
+### Page 1 – Airline Pricing Analysis
 
-**Business Analytics | Pricing Analytics | Predictive Modelling**
+### Page 2 – Route Analysis
 
-**Technology Stack:** Excel | PostgreSQL | Python | Machine Learning | Power BI
+**Dashboard Screenshot**
+
+
+### Page 3 – Model Performance Analysis
+
+**Dashboard Screenshot**
+
+
+
+## 🚀 14. Future Scope
+
+- Improve model validation using cross-validation.
+- Explore additional predictive features.
+- Evaluate model performance across airlines, routes and travel classes.
+- Develop a user-friendly ticket-price estimation application.
+- Incorporate additional operational and market data for broader analysis.
+
+## 👨‍💻 15. Project Conclusion
+
+This project demonstrates an end-to-end application of data analytics, SQL, Python, machine learning and business intelligence in the aviation sector.
+
+By transforming historical flight data into structured analysis, predictive estimates and interactive dashboards, the project provides a practical understanding of airline ticket pricing patterns and data-driven decision-making.
+
+---
+
+**Project:** Airline Pricing & Demand Analytics  
+**Domain:** Aviation | Business Analytics | Machine Learning  
+**Focus:** Historical Price Analysis & Prediction
